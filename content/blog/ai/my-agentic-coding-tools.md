@@ -1,7 +1,7 @@
 ---
 title: "My Current Agentic Coding Process"
 date: 2026-04-26T09:00:00-05:00
-lastmod: 2026-12-25T09:00:00-05:00
+lastmod: 2026-12-27T20:47:09-05:00
 author: Jon
 layout: post
 slug: my-agentic-coding-tools
@@ -86,6 +86,24 @@ So this often looks like me finding a bug or UX oddity, asking Claude to fix it,
 
 Once I'm satisfied, I mark the PR as ready for review and share it with the team. 
 
+
+## Upkeep
+
+### debrief
+
+I have a custom `debrief` skill based on the article [How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://archive.superhuman.ai/2128546860163879229). I know there are existing skills that accomplish the same thing, but a former co-worker told me he had a lot of luck just telling Claude to "set up the brain" from that article, so I had Claude build mine the same way.
+
+> Before you finish, update the brain. What did you learn about me, this project or this person that you'd want to know next time? Add it to the right file with today's date. If something in there is now wrong, fix it and say what changed.
+>
+> -- Greg Isenberg
+
+My skill goes through my sessions for places I've had to steer the agent, and through my PRs for feedback I've received. In both cases, it will suggest a change to my collection of memories and instructions to avoid similar issues in the future. I set it up to have a "hold" option that doesn't change anything but saves the finding in case it happens again.
+
+### chezmoi
+
+I use [chezmoi](https://www.chezmoi.io) to manage my dotfiles as well as my Claude files. The Claude files include my CLAUDE.md, user settings, and memory files. This lets me transfer them to any new computer I get at work, as well as share them with my co-workers so they can crib from my tools. 
+
+
 ## TL;DR
 
 * [Claude Desktop](https://claude.ai)
@@ -94,6 +112,7 @@ Once I'm satisfied, I mark the PR as ready for review and share it with the team
 * [grill-me](https://github.com/mattpocock/skills)
 * [code-simplifier](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md) 
 * [Code Review Plugin](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-review/README.md)
+* [chezmoi](https://www.chezmoi.io)
 
 
 ## Things I've Stopped Using
